@@ -14,6 +14,11 @@ and reporting results against the right baseline.
 - **Jury scores at the 2025 International Chopin Piano Competition** (honors thesis,
   advisor: Prof. Richard L. Smith): matrix completion for recusal gaps and
   comparison of hierarchical, k-means, Gaussian mixture and robust clustering in R.
+  → [chopin-jury-clustering](https://github.com/zixinl548/chopin-jury-clustering)
+- **Synthetic faces with known expressions** (advisor: Prof. Xianming Tan): faces generated
+  with LivePortrait and MagicFace from known control values, used to test whether LibreFace
+  and py-feat read facial Action Units back correctly.
+  → [synthetic-au-probe](https://github.com/zixinl548/synthetic-au-probe)
 
 ### Tools
 Python · R · SQL · SAS · Linux/Bash · Slurm (HPC) · Git · LaTeX
