@@ -1,16 +1,22 @@
-## Hi there 👋
+# Zixin (Nancy) Li
 
-<!--
-**zixinl548/zixinl548** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Statistics & Analytics major (Economics minor) at UNC Chapel Hill, class of 2027.
+I work on applied statistics and machine learning for behavioral and health data,
+with an emphasis on careful evaluation: subject-grouped cross-validation, ablations,
+and reporting results against the right baseline.
 
-Here are some ideas to get you started:
+### Research
+- **Confusion detection from facial video** (advisor: Prof. Xianming Tan):
+  LibreFace + MiniRocket vs. an EfficientNet-B0 + BiGRU baseline on DAiSEE.
+  Ablations show head pose, not facial Action Units, carries the signal.
+  → [daisee-minirocket](https://github.com/zixinl548/daisee-minirocket) ·
+  [daisee-confusion-comparator](https://github.com/zixinl548/daisee-confusion-comparator)
+- **Jury scores at the 2025 International Chopin Piano Competition** (honors thesis,
+  advisor: Prof. Richard L. Smith): matrix completion for recusal gaps and
+  comparison of hierarchical, k-means, Gaussian mixture and robust clustering in R.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Python · R · SQL · SAS · Linux/Bash · Slurm (HPC) · Git · LaTeX
+
+### Contact
+[LinkedIn](https://linkedin.com/in/zixin-li-2a1951328)
