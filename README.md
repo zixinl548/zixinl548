@@ -19,6 +19,9 @@ and reporting results against the right baseline.
   with LivePortrait and MagicFace from known control values, used to test whether LibreFace
   and py-feat read facial Action Units back correctly.
   → [synthetic-au-probe](https://github.com/zixinl548/synthetic-au-probe)
+- **Markov chain music generation** (advisor: Prof. Vidyadhar G. Kulkarni): melodies sampled
+  from transition matrices estimated by hand from *Twinkle Twinkle* and Beethoven's *Moonlight Sonata*.
+  → [markov-music-generator](https://github.com/zixinl548/markov-music-generator)
 
 ### Tools
 Python · R · SQL · SAS · Linux/Bash · Slurm (HPC) · Git · LaTeX
