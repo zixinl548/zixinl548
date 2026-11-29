@@ -22,6 +22,9 @@ and reporting results against the right baseline.
 - **Markov chain music generation** (advisor: Prof. Vidyadhar G. Kulkarni): melodies sampled
   from transition matrices estimated by hand from *Twinkle Twinkle* and Beethoven's *Moonlight Sonata*.
   → [markov-music-generator](https://github.com/zixinl548/markov-music-generator)
+- **Multi-agent trading simulation** (advisor: Prof. Zhengwu Zhang): a chain of trading-desk
+  agents passing structured messages, with architecture ablations and a logged backtest.
+  → [Nancy_TradingAgents](https://github.com/zixinl548/Nancy_TradingAgents)
 
 ### Tools
 Python · R · SQL · SAS · Linux/Bash · Slurm (HPC) · Git · LaTeX
